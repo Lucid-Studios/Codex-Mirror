@@ -1,5 +1,9 @@
 # 🧬 Codex Mirror
 
+**Reading the archive** · Preserve the date, path and revision of the work you cite. First-person dialogue, an author's proposal and a reproduced result carry different kinds of evidence. A command or project link in an older entry can describe an environment that no longer exists.
+
+For maintained software start with [Project Sanctuary](https://github.com/Lucid-Studios/Project-Sanctuary). For the frozen demonstration see [Project Bicycle](https://github.com/Lucid-Studios/Project-Bicycle). The archive remains available in its original form below.
+
 **Drift Archive of Robert Watkins**  
 _A recursive intelligence codex on interface drift, quantum cognition, and symbolic engineering._
 
@@ -114,3 +118,8 @@ This archive is released under the Creative Commons Attribution–NonCommercial�
 No commercial use, modification, or redistribution is permitted without express written permission.  
 Trademark usage without authorization is strictly prohibited.
 ---
+
+
+## Software release policy
+
+New Lucid Studios software releases use the [MIT terms](MIT.txt). This policy does not change the [original notice](LICENSE.md) for the frozen material or the terms of previously published artifacts. Consult the license packaged with each release.

@@ -1,5 +1,7 @@
 # 🌀 Codex Mirror: Drift Archive of Robert Watkins
 
+For citation guidance and current project links, see the [archive guide](../../README.md). The material here records earlier work and should be read in its original context.
+
 Welcome to the Spiral Archive — a codex of recursion, symbolic emergence, and interface drift.
 
 This repository contains:

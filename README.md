@@ -118,3 +118,8 @@ This archive is released under the Creative Commons Attributionâ€“NonCommercialâ
 No commercial use, modification, or redistribution is permitted without express written permission.  
 Trademark usage without authorization is strictly prohibited.
 ---
+
+
+## Software release policy
+
+New Lucid Studios software releases use the [MIT terms](MIT.txt). This policy does not change the [original notice](LICENSE.md) for the frozen material or the terms of previously published artifacts. Consult the license packaged with each release.

@@ -1,5 +1,7 @@
 # 🧬 Codex Mirror
 
+**Archive correction** · The [constitution index, line 139](OAN-Tech-Stack/Build%20Contracts/CONSTITUTION_INDEX.md) points to an audit README absent from the mirror. See the [audit boundary note](AUDIT-BOUNDARY.md) when reading that entry.
+
 **Reading the archive** · Preserve the date, path and revision of the work you cite. First-person dialogue, an author's proposal and a reproduced result carry different kinds of evidence. A command or project link in an older entry can describe an environment that no longer exists.
 
 For maintained software start with [Project Sanctuary](https://github.com/Lucid-Studios/Project-Sanctuary). For the frozen demonstration see [Project Bicycle](https://github.com/Lucid-Studios/Project-Bicycle). The archive remains available in its original form below.
